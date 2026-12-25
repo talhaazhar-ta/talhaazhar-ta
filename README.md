@@ -8,8 +8,15 @@
 
 - 💻 I build production websites and web apps, mostly with **Next.js**, **React** and **TypeScript**
 - 🔄 I migrate legacy **WordPress** sites to modern Next.js stacks
-- 🩺 Recently built a full-stack telehealth platform with appointment booking and live video/chat
-- 🌱 Always improving my full-stack and deployment skills
+- ✅ I use AI coding tools (Claude Code) daily, backed by automated tests and CI
+
+## Selected work
+
+**[Avatar Talk](https://avatartalk-beta.vercel.app)**: online therapy without showing your face (final-year project)
+
+- Patients book a therapist and join the video call as a real-time 3D avatar. The camera feed never leaves their device.
+- React, Node.js, Express, MongoDB, LiveKit, Socket.IO, three.js, MediaPipe. 92 automated tests.
+- [Case study: what I built and how it works](https://talhaazhar-ta.vercel.app/projects/avatar-talk)
 
 ## Tech stack
 
@@ -31,7 +38,6 @@
 ## Get in touch
 
 <p>
-  <a href="https://talhaazhar-ta.vercel.app/Talha-Azhar-CV.pdf"><img src="https://img.shields.io/badge/Download_CV-2EA44F?style=for-the-badge&logoColor=white" alt="Download CV" /></a>
   <a href="https://talhaazhar-ta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/talhaazhar-ta/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:talhazhar.ta@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
